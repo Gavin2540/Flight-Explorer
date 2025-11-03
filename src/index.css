@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-50 text-gray-900 min-h-screen;
+}
+
+.dark body {
+  background-color: #0f172a; /* gray-900 */
+  color: #e6eef6;
+}
+
+.status-badge {
+  @apply px-2 py-1 rounded-full text-sm font-medium;
+}
+
+.status-ontime {
+  @apply bg-green-100 text-green-800;
+}
+
+.status-delayed {
+  @apply bg-yellow-100 text-yellow-800;
+}
+
+.status-cancelled {
+  @apply bg-red-100 text-red-800;
+}
+
+/* App accent color (used by Header logo) */
+.text-primary-600 {
+  color: #0ea5a4; /* teal-500-ish */
+}
+
+.logo-mark {
+  @apply w-10 h-10 rounded-full bg-gradient-to-tr from-teal-400 to-cyan-400 flex items-center justify-center text-white shadow-sm;
+}
